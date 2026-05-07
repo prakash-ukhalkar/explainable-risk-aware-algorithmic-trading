@@ -1,14 +1,13 @@
-# Explainable Risk-Aware Algorithmic Trading
+# Explainable Risk-Aware Algorithmic Trading and Stock Price Prediction
 
-This project focuses on developing an explainable and risk-aware algorithmic trading system.
+This repository contains the implementation of an ML/DL-based algorithmic trading framework for stock/index price direction prediction, trading signal generation, backtesting, and explainable model evaluation.
 
-## Project Structure
+## Core Focus
 
-- data/: Contains raw, processed, and external data.
-- 
-otebooks/: Jupyter notebooks for data collection, EDA, modeling, and evaluation.
-- src/: Source code for the project.
-- eports/: Generated analysis as HTML, PDF, LaTeX, etc.
-- configs/: Configuration files.
-- 	ests/: Unit tests.
-- docs/: Documentation.
+- Algorithmic Trading
+- Stock Price Direction Prediction
+- Machine Learning and Deep Learning
+- Technical Indicators and Volatility Features
+- Risk-Aware Backtesting
+- Explainable AI
+- Indian Stock Market Case Study: Nifty 50, Bank Nifty, and selected indices/stocks
