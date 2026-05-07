@@ -1,0 +1,16 @@
+# General Configuration
+project_name: "Explainable Risk-Aware Algorithmic Trading"
+version: "0.1.0"
+
+# Data Paths
+data_paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  external: "data/external"
+
+# Model Parameters
+model:
+  type: "random_forest"
+  params:
+    n_estimators: 100
+    max_depth: 10
