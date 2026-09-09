@@ -1,0 +1,12 @@
+instrument,file,rows,cols,start_date,end_date
+AXIS_BANK,axis_bank_regime.csv,2257,106,2017-01-23,2026-03-27
+BANK_NIFTY,bank_nifty_regime.csv,2259,103,2017-01-23,2026-03-27
+HDFC_BANK,hdfc_bank_regime.csv,2257,106,2017-01-23,2026-03-27
+ICICI_BANK,icici_bank_regime.csv,2257,106,2017-01-23,2026-03-27
+INFOSYS,infosys_regime.csv,2257,106,2017-01-23,2026-03-27
+KOTAK_BANK,kotak_bank_regime.csv,2257,106,2017-01-23,2026-03-27
+NIFTY_50,nifty_50_regime.csv,2259,103,2017-01-23,2026-03-27
+RELIANCE,reliance_regime.csv,2257,106,2017-01-23,2026-03-27
+SBI,sbi_regime.csv,2257,106,2017-01-23,2026-03-27
+SENSEX,sensex_regime.csv,2259,103,2017-01-23,2026-03-27
+TCS,tcs_regime.csv,2257,106,2017-01-23,2026-03-27

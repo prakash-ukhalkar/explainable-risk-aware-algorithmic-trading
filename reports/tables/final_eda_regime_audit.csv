@@ -1,0 +1,15 @@
+Metric,Value
+total_instruments_loaded,11
+successfully_regime_labelled_instruments,11
+regime_output_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\data\processed\regime
+combined_regime_panel_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\data\processed\regime\combined_regime_panel.csv
+market_summary_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\market_eda_summary.csv
+drawdown_summary_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\drawdown_summary.csv
+regime_summary_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\market_regime_summary.csv
+regime_wise_summary_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\regime_wise_target_return_summary.csv
+correlation_summary_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\feature_target_correlation_summary.csv
+figures_output_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\figures\eda_regime
+minimum_rows_regime_data,2257
+maximum_rows_regime_data,2259
+mean_rows_regime_data,2257.5454545454545
+sample_instrument_used_for_plots,NIFTY_50

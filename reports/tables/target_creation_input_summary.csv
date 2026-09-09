@@ -1,0 +1,12 @@
+instrument,file,rows,cols,start_date,end_date
+AXIS_BANK,axis_bank_features.csv,2258,93,2017-01-23,2026-03-30
+BANK_NIFTY,bank_nifty_features.csv,2260,90,2017-01-23,2026-03-30
+HDFC_BANK,hdfc_bank_features.csv,2258,93,2017-01-23,2026-03-30
+ICICI_BANK,icici_bank_features.csv,2258,93,2017-01-23,2026-03-30
+INFOSYS,infosys_features.csv,2258,93,2017-01-23,2026-03-30
+KOTAK_BANK,kotak_bank_features.csv,2258,93,2017-01-23,2026-03-30
+NIFTY_50,nifty_50_features.csv,2260,90,2017-01-23,2026-03-30
+RELIANCE,reliance_features.csv,2258,93,2017-01-23,2026-03-30
+SBI,sbi_features.csv,2258,93,2017-01-23,2026-03-30
+SENSEX,sensex_features.csv,2260,90,2017-01-23,2026-03-30
+TCS,tcs_features.csv,2258,93,2017-01-23,2026-03-30

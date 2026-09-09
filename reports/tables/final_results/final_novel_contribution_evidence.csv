@@ -1,0 +1,8 @@
+novel_contribution,implementation_evidence,output_file_or_figure,paper_section_where_used
+End-to-end reproducible algorithmic trading pipeline,10 sequential notebooks with standardized data flow.,paper_fig_11,Methodology
+Multi-instrument Indian-market evaluation,"Backtested across 11 key indices and stocks (NIFTY 50, etc.).",paper_table_01,Results
+"Comparison of rule-based, ML, and DL signals",Unified backtesting results in common-period comparison.,paper_table_10,Discussion
+Common-period fair comparison,Restricted all models to identical evaluation date windows.,paper_fig_04,Methodology
+Transaction-cost and slippage-aware backtesting,Integrated 0.1% total cost per position change.,paper_table_09,Results
+Regime-wise robustness evaluation,Analyzed strategy stability in volatile and trending markets.,paper_table_12,Discussion
+XAI-based interpretation of selected ML model,Applied SHAP values to OHLCV-derived indicators.,paper_fig_10,Interpretability

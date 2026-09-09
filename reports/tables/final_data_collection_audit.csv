@@ -1,0 +1,2 @@
+total_instruments_attempted,successful_downloads,failed_downloads,research_period,instruments_with_val_issues,raw_data_path,tables_report_path,figures_report_path
+11,11,0,2016-04-01 to 2026-04-01 (end exclusive),0,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\data\raw\market,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\figures\data_collection

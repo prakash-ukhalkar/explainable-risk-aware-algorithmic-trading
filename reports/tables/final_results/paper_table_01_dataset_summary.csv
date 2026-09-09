@@ -1,0 +1,12 @@
+instrument,ticker,asset_type,rows,start_date,end_date,missing_values,validation_issues,file_path,download_timestamp
+NIFTY_50,^NSEI,Index,2463,2016-04-01,2026-03-30,0,No major issues,data\raw\market\nifty_50_ohlcv.csv,2026-05-08 12:33:09
+BANK_NIFTY,^NSEBANK,Index,2465,2016-04-01,2026-03-30,0,No major issues,data\raw\market\bank_nifty_ohlcv.csv,2026-05-08 12:33:09
+SENSEX,^BSESN,Index,2461,2016-04-01,2026-03-30,0,No major issues,data\raw\market\sensex_ohlcv.csv,2026-05-08 12:33:09
+HDFC_BANK,HDFCBANK.NS,Stock,2469,2016-04-01,2026-03-30,0,No major issues,data\raw\market\hdfc_bank_ohlcv.csv,2026-05-08 12:33:09
+ICICI_BANK,ICICIBANK.NS,Stock,2469,2016-04-01,2026-03-30,0,No major issues,data\raw\market\icici_bank_ohlcv.csv,2026-05-08 12:33:09
+SBI,SBIN.NS,Stock,2469,2016-04-01,2026-03-30,0,No major issues,data\raw\market\sbi_ohlcv.csv,2026-05-08 12:33:09
+AXIS_BANK,AXISBANK.NS,Stock,2469,2016-04-01,2026-03-30,0,No major issues,data\raw\market\axis_bank_ohlcv.csv,2026-05-08 12:33:09
+KOTAK_BANK,KOTAKBANK.NS,Stock,2469,2016-04-01,2026-03-30,0,No major issues,data\raw\market\kotak_bank_ohlcv.csv,2026-05-08 12:33:09
+RELIANCE,RELIANCE.NS,Stock,2469,2016-04-01,2026-03-30,0,No major issues,data\raw\market\reliance_ohlcv.csv,2026-05-08 12:33:09
+TCS,TCS.NS,Stock,2469,2016-04-01,2026-03-30,0,No major issues,data\raw\market\tcs_ohlcv.csv,2026-05-08 12:33:09
+INFOSYS,INFY.NS,Stock,2469,2016-04-01,2026-03-30,0,No major issues,data\raw\market\infosys_ohlcv.csv,2026-05-08 12:33:09

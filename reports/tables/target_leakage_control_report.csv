@@ -1,0 +1,8 @@
+column_name,reason_to_exclude_from_features
+Next_Close_H1,Future close price used only to calculate target return; exclude from model features.
+Target_Return_1D,Regression target label; exclude from model features.
+Target_Direction_1D,Binary classification target label; exclude from model features.
+Target_Signal_Fixed,Fixed-threshold trading signal target; exclude from model features.
+Target_Signal_VolAdj,Volatility-adjusted trading signal target; exclude from model features.
+Volatility_Threshold,Helper threshold used to define volatility-adjusted target; exclude to avoid target-definition leakage.
+Target_Creation_Timestamp,Metadata column; not a predictive market feature.

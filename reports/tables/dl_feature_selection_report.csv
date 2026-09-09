@@ -1,0 +1,12 @@
+instrument,total_columns,selected_feature_count,excluded_target_leakage_columns,selected_feature_columns
+AXIS_BANK,106,85,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+BANK_NIFTY,103,82,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+HDFC_BANK,106,85,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+ICICI_BANK,106,85,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+INFOSYS,106,85,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+KOTAK_BANK,106,85,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+NIFTY_50,103,82,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+RELIANCE,106,85,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+SBI,106,85,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+SENSEX,103,82,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."
+TCS,106,85,20,"Adj Close, Close, High, Low, Open, Volume, Return_1D, Return_2D, Return_3D, Return_5D..."

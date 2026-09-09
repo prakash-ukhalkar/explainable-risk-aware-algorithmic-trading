@@ -1,0 +1,12 @@
+instrument,file,rows,start_date,end_date
+AXIS_BANK,axis_bank_aligned.csv,2459,2016-04-01,2026-03-30
+BANK_NIFTY,bank_nifty_aligned.csv,2459,2016-04-01,2026-03-30
+HDFC_BANK,hdfc_bank_aligned.csv,2459,2016-04-01,2026-03-30
+ICICI_BANK,icici_bank_aligned.csv,2459,2016-04-01,2026-03-30
+INFOSYS,infosys_aligned.csv,2459,2016-04-01,2026-03-30
+KOTAK_BANK,kotak_bank_aligned.csv,2459,2016-04-01,2026-03-30
+NIFTY_50,nifty_50_aligned.csv,2459,2016-04-01,2026-03-30
+RELIANCE,reliance_aligned.csv,2459,2016-04-01,2026-03-30
+SBI,sbi_aligned.csv,2459,2016-04-01,2026-03-30
+SENSEX,sensex_aligned.csv,2459,2016-04-01,2026-03-30
+TCS,tcs_aligned.csv,2459,2016-04-01,2026-03-30

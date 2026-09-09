@@ -1,0 +1,8 @@
+metric,value
+reports_loaded,46
+common_period_available,True
+best_overall_strategy,AXIS_BANK_ExtraTrees_Signal_LongOnly
+best_overall_sharpe,1.6387262772388675
+best_overall_total_return,0.3648249925754205
+xai_model_used,LGBMClassifier
+final_tables_output_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\final_results

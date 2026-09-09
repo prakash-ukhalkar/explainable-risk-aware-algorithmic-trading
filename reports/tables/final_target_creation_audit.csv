@@ -1,0 +1,15 @@
+Metric,Value
+total_instruments_loaded,11
+successfully_targeted_instruments,11
+modeling_output_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\data\processed\modeling
+combined_modeling_panel_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\data\processed\modeling\combined_modeling_panel.csv
+target_summary_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\target_creation_summary.csv
+target_quality_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\target_quality_audit.csv
+leakage_control_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\target_leakage_control_report.csv
+figures_output_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\figures\target_creation
+minimum_rows_after_target_creation,2257
+maximum_rows_after_target_creation,2259
+mean_rows_after_target_creation,2257.5454545454545
+minimum_retention_percentage,99.96
+maximum_retention_percentage,99.96
+mean_retention_percentage,99.96

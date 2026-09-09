@@ -1,0 +1,5 @@
+research_gap,how_project_addresses_gap,evidence_table_or_figure
+Limited realistic trading evaluation,Implemented transaction-cost and slippage-aware unified backtesting (0.1% cost).,"paper_table_10, paper_fig_01"
+Weak benchmark comparison,"Compared Buy-and-Hold, Rule-Based Baselines, ML, and DL models under unified conditions.","paper_table_11, paper_fig_07"
+Unfair comparison windows in evaluation,Applied common-period evaluation logic to ensure fair head-to-head benchmarking.,"paper_table_10, paper_fig_04"
+Black-box ML/DL decision-making,Used SHAP and native tree importance to interpret selected ML models.,"paper_table_13, paper_fig_10"

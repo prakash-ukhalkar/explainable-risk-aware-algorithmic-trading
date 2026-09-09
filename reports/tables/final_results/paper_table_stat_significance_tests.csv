@@ -1,0 +1,7 @@
+metric,comparison,n_instruments,mean_a,mean_b,median_difference,wilcoxon_statistic,p_value_one_sided,significant_at_p05,significant_at_p10,interpretation
+sharpe_ratio,ml_vs_baseline,11,0.6170912553563617,0.4319546870285176,0.1571453450846022,42.0,0.232421875,False,False,No significant outperformance at p<0.05 (p=0.232)
+sharpe_ratio,dl_vs_baseline,11,0.416018520844489,0.4319546870285176,-0.1745178854626547,31.0,0.58447265625,False,False,No significant outperformance at p<0.05 (p=0.584)
+sharpe_ratio,ml_vs_dl,11,0.6170912553563617,0.416018520844489,0.0871680774799057,46.0,0.13916015625,False,False,No significant outperformance at p<0.05 (p=0.139)
+total_return,ml_vs_baseline,11,0.1924312177407777,0.1151440624434787,-0.0134454322303581,34.0,0.48291015625,False,False,No significant outperformance at p<0.05 (p=0.483)
+total_return,dl_vs_baseline,11,0.1701235798714246,0.1151440624434787,-0.0490768122790599,40.0,0.28857421875,False,False,No significant outperformance at p<0.05 (p=0.289)
+total_return,ml_vs_dl,11,0.1924312177407777,0.1701235798714246,0.0186690567698966,36.0,0.41552734375,False,False,No significant outperformance at p<0.05 (p=0.416)

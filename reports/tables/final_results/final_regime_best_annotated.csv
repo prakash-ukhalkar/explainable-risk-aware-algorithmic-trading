@@ -1,0 +1,7 @@
+regime_type,regime_value,instrument,source_type,strategy_name,mode,sharpe_approx,annualized_return_approx,annualized_volatility_approx,win_rate,mean_strategy_return,n_trading_days,statistically_thin,caution_note,sharpe_annotated
+Combined_Regime,Bear_High_Volatility,RELIANCE,ml,RandomForest_Signal_LongShort,long_short,19.696037312014305,0.7729625104610977,0.0392445697688438,1.0,0.0030673115494488,28,True,< 50 trading days — Sharpe unreliable; report with caution,19.70 †
+Combined_Regime,Bear_Normal_Volatility,KOTAK_BANK,ml,LightGBM_Signal_LongShort,long_short,7.81940446989251,3.009482917821492,0.3848736728492652,0.6538461538461539,0.0119423925310376,322,False,,7.82
+Combined_Regime,Bull_High_Volatility,NIFTY_50,dl,GRU_Signal_LongOnly,long_short,10.055018095954392,1.1356720695948617,0.1129458006695976,0.7741935483870968,0.004506635196805,267,False,,10.06
+Combined_Regime,Bull_Normal_Volatility,RELIANCE,ml,ExtraTrees_Signal_LongShort,long_short,2.278290789559686,0.4538131823075261,0.1991901930987626,0.5627705627705628,0.0018008459615378,1244,False,,2.28
+Combined_Regime,Sideways_High_Volatility,HDFC_BANK,dl,BiLSTM_Signal_LongOnly,long_only,9.813703761403596,1.4092989157466915,0.143605202481181,0.8181818181818182,0.0055924560148678,48,True,< 50 trading days — Sharpe unreliable; report with caution,9.81 †
+Combined_Regime,Sideways_Normal_Volatility,ICICI_BANK,ml,RandomForest_Signal_LongShort,long_short,4.989871223858661,0.7777860069021432,0.1558729618478374,0.6071428571428571,0.0030864524083418,168,False,,4.99
