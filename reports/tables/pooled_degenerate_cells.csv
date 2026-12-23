@@ -1,0 +1,6 @@
+instrument,strategy
+BANK_NIFTY,dl:DL_Attention-LSTM_Signal_LongOnly:long_only
+BANK_NIFTY,dl:DL_Attention-LSTM_Signal_LongShort:long_short
+BANK_NIFTY,dl:DL_LSTM_Signal_LongOnly:long_only
+SBI,dl:DL_CNN-LSTM_Signal_LongOnly:long_only
+SBI,dl:DL_CNN-LSTM_Signal_LongShort:long_short

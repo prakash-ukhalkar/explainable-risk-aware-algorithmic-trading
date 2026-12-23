@@ -1,0 +1,5 @@
+test,T,n_candidates,best_candidate,best_mean_bp_per_day,p_rc,p_spa
+A_universal,450,33,baseline:Signal_SMA:long_only,1.9746050748581516,0.6175,0.4945
+B1_neural_vs_classical,450,10,dl:DL_CNN-LSTM_Signal_LongShort:long_short,3.4620940783190814,0.219,0.1195
+B2_classical_vs_neural,450,14,ml:ML_ExtraTrees_Signal_LongShort:long_short,1.7000587292257558,0.687,0.62
+C_fully_pooled,450,358,TCS:dl:DL_LSTM_Signal_LongShort:long_short,13.930792890842948,0.7775,0.6695

@@ -5,7 +5,7 @@ dl_files_loaded,11
 total_instruments_backtested,11
 total_signals_backtested,396
 common_period_comparison_available,True
-common_period_performance_report_path,F:\MLSAPU\explainable-risk-aware-algorithmic-trading\reports\tables\unified_backtest_common_period_performance_summary.csv
+common_period_performance_report_path,E:\Research-IPR\Research_BN_N50\explainable-risk-aware-algorithmic-trading\reports\tables\unified_backtest_common_period_performance_summary.csv
 best_overall_instrument,AXIS_BANK
 best_overall_source_type,ml
 best_overall_strategy,ExtraTrees_Signal_LongShort

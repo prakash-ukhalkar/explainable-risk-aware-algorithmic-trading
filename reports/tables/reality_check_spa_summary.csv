@@ -1,2 +1,2 @@
 n_instruments_tested,n_significant_white_rc_p05,n_significant_hansen_spa_p05,pct_significant_white_rc,pct_significant_hansen_spa,median_p_value_white_rc,median_p_value_hansen_spa,n_bootstrap_reps,mean_block_length
-11,0,0,0.0,0.0,0.6375,0.721,2000,10
+11,0,0,0.0,0.0,0.6375,0.5855,2000,10
