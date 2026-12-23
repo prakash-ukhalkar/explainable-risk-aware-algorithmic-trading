@@ -61,7 +61,7 @@ for path in [DATA_RAW, DATA_PROCESSED, DATA_EXTERNAL, REPORTS_FIGURES, REPORTS_T
     path.mkdir(parents=True, exist_ok=True)
 
 RANDOM_STATE = 42
-START_DATE = "2014-01-01"
+START_DATE = "2016-04-01"
 END_DATE = None
 
 print("Project root:", PROJECT_ROOT)
