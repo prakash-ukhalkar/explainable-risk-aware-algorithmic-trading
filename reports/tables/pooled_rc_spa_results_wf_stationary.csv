@@ -1,0 +1,5 @@
+test,T,n_candidates,best_candidate,best_mean_bp_per_day,p_rc,p_spa
+A_universal,1491,35,baseline:Signal_Voting:long_short,-1.4478190013607464,0.9975,1.0
+B1_neural_vs_classical,1491,12,dl:DL_Transformer_Signal_LongShort:long_short,4.591113530087962,0.022,0.0285
+B2_classical_vs_neural,1491,14,ml:ML_SVM_RBF_Signal_LongShort:long_short,4.44804115908956,0.043,0.0855
+C_fully_pooled,1491,382,KOTAK_BANK:ml:ML_RandomForest_Signal_LongShort:long_short,4.95689851782922,0.9845,0.995
