@@ -1,0 +1,3 @@
+instrument,strategy
+NASDAQ,ml:ML_SVM_RBF_Signal_LongOnly:long_only
+NASDAQ,ml:ML_SVM_RBF_Signal_LongShort:long_short

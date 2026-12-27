@@ -1,0 +1,4 @@
+instrument,strategy
+BANK_NIFTY,ml:ML_SVM_RBF_Signal_LongOnly:long_only
+INFOSYS,ml:ML_SVM_RBF_Signal_LongOnly:long_only
+INFOSYS,ml:ML_SVM_RBF_Signal_LongShort:long_short

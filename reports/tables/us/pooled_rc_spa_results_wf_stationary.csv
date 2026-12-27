@@ -1,0 +1,5 @@
+test,T,n_candidates,best_candidate,best_mean_bp_per_day,p_rc,p_spa
+A_universal,1548,35,baseline:Signal_Voting:long_only,-0.9062703622720703,0.995,1.0
+B1_neural_vs_classical,1548,12,dl:DL_Attention-LSTM_Signal_LongShort:long_short,3.852088024194118,0.0755,0.069
+B2_classical_vs_neural,1548,14,ml:ML_SVM_RBF_Signal_LongShort:long_short,7.463046575773776,0.0005,0.0035
+C_fully_pooled,1548,383,AAPL:baseline:Signal_Voting:long_only,1.3175074893263035,1.0,0.9985

@@ -1,0 +1,12 @@
+instrument,T,K_distinct,best,best_mean_bp_per_day,p_rc,p_spa
+SP500,1558,38,baseline:Signal_Voting:long_only,0.44492332729452644,0.949,0.8625
+NASDAQ,1558,36,baseline:Signal_Voting:long_only,-0.21224523810730395,0.96,1.0
+DOW,1558,38,baseline:Signal_Voting:long_only,0.34122737685790033,0.9625,0.8575
+AAPL,1548,39,baseline:Signal_Voting:long_only,1.3175074893263035,0.909,0.806
+MSFT,1548,38,ml:ML_SVM_RBF_Signal_LongOnly:long_only,-0.7301270994279646,0.998,1.0
+JPM,1548,39,baseline:Signal_Voting:long_only,-0.28541388561260794,0.9645,1.0
+XOM,1548,39,baseline:Signal_Voting:long_short,-1.8729253377136212,0.9975,1.0
+JNJ,1548,38,baseline:Signal_MACD:long_only,-1.2274079799983464,0.9985,1.0
+WMT,1548,39,ml:ML_SVM_RBF_Signal_LongOnly:long_only,-0.38282599115307886,0.999,1.0
+BAC,1548,39,ml:ML_SVM_RBF_Signal_LongOnly:long_only,-1.181871840672903,0.9935,1.0
+PG,1548,39,baseline:Signal_Voting:long_short,-0.3918232887388262,0.996,1.0

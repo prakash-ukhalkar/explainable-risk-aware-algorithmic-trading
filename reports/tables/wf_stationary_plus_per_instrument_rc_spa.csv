@@ -1,0 +1,12 @@
+instrument,T,K_distinct,best,best_mean_bp_per_day,p_rc,p_spa
+AXIS_BANK,1491,39,baseline:Signal_EMA:long_only,-0.5308598116473068,0.9885,1.0
+BANK_NIFTY,1493,38,dl:DL_Attention-LSTM_Signal_LongShort:long_short,2.665535081183734,0.759,0.8905
+HDFC_BANK,1491,39,ml:ML_SVM_RBF_Signal_LongShort:long_short,0.16333459408539364,0.9645,0.9285
+ICICI_BANK,1491,38,baseline:Signal_Voting:long_only,-1.8317548191765782,0.9955,1.0
+INFOSYS,1491,37,baseline:Signal_EMA:long_only,0.2317062506056512,0.9545,0.9425
+KOTAK_BANK,1491,39,ml:ML_RandomForest_Signal_LongShort:long_short,4.95689851782922,0.631,0.799
+NIFTY_50,1493,39,baseline:Signal_SMA:long_only,-0.15988465264588642,0.9845,1.0
+RELIANCE,1491,38,ml:ML_SVM_RBF_Signal_LongOnly:long_only,-1.794827163209225,0.9995,1.0
+SBI,1491,38,dl:DL_Transformer_Signal_LongOnly:long_only,-1.0853403597528588,0.9875,1.0
+SENSEX,1493,39,baseline:Signal_Voting:long_only,-0.014144575085062533,0.961,1.0
+TCS,1491,39,dl:DL_Transformer_Signal_LongShort:long_short,4.644848206111052,0.566,0.711
