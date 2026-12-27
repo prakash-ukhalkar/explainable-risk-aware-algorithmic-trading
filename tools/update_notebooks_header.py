@@ -216,7 +216,7 @@ NOTEBOOK_META = {
             "**Research Conclusions** — Key findings, limitations, and future directions.",
         ],
         "reads":  "All `data/processed/` prediction files and `reports/tables/` metrics.",
-        "writes": "`reports/tables/final_results_summary.csv`, `reports/paper_draft/`",
+        "writes": "`reports/tables/final_results_summary.csv`",
         "fig_dir": "xai_results",
     },
 }

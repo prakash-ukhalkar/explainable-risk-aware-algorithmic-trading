@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Builds the p-value bar chart for White's Reality Check and Hansen's SPA test,
-the one result in the reframed manuscript with no existing figure."""
+the one result with no existing figure."""
 import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
@@ -39,6 +39,6 @@ for rect in list(b1) + list(b2):
                 xytext=(0, 2), textcoords="offset points", ha="center", fontsize=7)
 
 plt.tight_layout()
-out_path = OUT / "paper_fig_12_reality_check_spa_pvalues.png"
+out_path = OUT / "results_fig_12_reality_check_spa_pvalues.png"
 plt.savefig(out_path, dpi=200)
 print("Saved", out_path)

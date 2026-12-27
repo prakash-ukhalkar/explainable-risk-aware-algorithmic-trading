@@ -20,7 +20,7 @@ y_pos = np.arange(len(stages))[::-1]
 plt.barh(y_pos, [1]*len(stages), color="#ecf0f1", edgecolor="#2c3e50")
 for i, stage in enumerate(stages): plt.text(0.5, y_pos[i], f"{i+1}. {stage}", ha="center", va="center", fontweight="bold")
 plt.xlim(0, 1); plt.axis("off"); plt.title("Research Pipeline Architecture", fontweight="bold"); plt.tight_layout()
-plt.savefig(REPORTS_FINAL_FIGURES / "paper_fig_11_research_pipeline.png", dpi=300); plt.show()'''
+plt.savefig(REPORTS_FINAL_FIGURES / "results_fig_11_research_pipeline.png", dpi=300); plt.show()'''
 
 NEW_PIPELINE = r'''# K. Research Pipeline Diagram (grouped, colour-coded flow)
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
@@ -94,7 +94,7 @@ ax_pipe.set_ylim(-0.3, y_cursor + 0.2)
 ax_pipe.axis("off")
 ax_pipe.set_title("Research Pipeline Architecture", fontsize=13, fontweight="bold", pad=14)
 plt.tight_layout()
-plt.savefig(REPORTS_FINAL_FIGURES / "paper_fig_11_research_pipeline.png", dpi=300, bbox_inches="tight")
+plt.savefig(REPORTS_FINAL_FIGURES / "results_fig_11_research_pipeline.png", dpi=300, bbox_inches="tight")
 plt.show()'''
 
 OLD_HEATMAP = '''# ── Heatmap: Feature × Instrument SHAP rank ──────────────────────────────

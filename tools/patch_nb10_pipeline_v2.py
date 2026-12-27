@@ -93,7 +93,7 @@ ax_pipe.set_ylim(-0.3, y_top_total + _header_h + 0.5)
 ax_pipe.axis("off")
 ax_pipe.set_title("Research Pipeline Architecture", fontsize=13, fontweight="bold", pad=14)
 plt.tight_layout()
-plt.savefig(REPORTS_FINAL_FIGURES / "paper_fig_11_research_pipeline.png", dpi=300, bbox_inches="tight")
+plt.savefig(REPORTS_FINAL_FIGURES / "results_fig_11_research_pipeline.png", dpi=300, bbox_inches="tight")
 plt.show()'''
 
 

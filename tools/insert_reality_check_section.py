@@ -11,14 +11,14 @@ NB_PATH = Path("notebooks/09_trading_strategy_backtest.ipynb")
 
 MD_SOURCE = """## 11a. Backtest Overfitting Control: White's Reality Check and Hansen's SPA Test
 
-**Q1-Journal Requirement.** This study evaluates 792 strategy-mode combinations (roughly 72 per instrument across baseline, ML, and DL families). Selecting the single best-performing strategy out of that many candidates without correction inflates the apparent outperformance through pure data-snooping / multiple-testing bias (Bailey et al., 2014, cited in this paper's own reference list). This section directly addresses that gap by applying:
+**Methodological note.** This study evaluates 792 strategy-mode combinations (roughly 72 per instrument across baseline, ML, and DL families). Selecting the single best-performing strategy out of that many candidates without correction inflates the apparent outperformance through pure data-snooping / multiple-testing bias (Bailey et al., 2014). This section directly addresses that gap by applying:
 
 1. **White's Reality Check (RC)** (White, 2000, *Econometrica*) — tests whether the best strategy's mean daily excess return over buy-and-hold is significantly positive once the search over *all* candidate strategies for that instrument is accounted for.
 2. **Hansen's Superior Predictive Ability (SPA) test** (Hansen, 2005, *J. Business & Economic Statistics*) — a studentized, power-corrected refinement of White's RC that down-weights strategies with clearly negative mean performance so that a few poor benchmarks do not artificially inflate the test's null distribution.
 
 Both tests are implemented via a **stationary bootstrap** (Politis & Romano, 1994) with mean block length 10 trading days, applied to the per-instrument matrix of daily excess returns (net strategy return − buy-and-hold return) computed over the **common evaluation period**. For each instrument, the null hypothesis is: *no strategy in the candidate set genuinely outperforms buy-and-hold; the best observed strategy's outperformance is attributable to search bias.* Rejecting the null (p < 0.05) indicates the best strategy's outperformance survives correction for testing many candidates simultaneously.
 
-Outputs are saved to `reports/tables/reality_check_spa_test.csv` (per instrument) and `reports/tables/reality_check_spa_summary.csv` (aggregate), and are forwarded to Notebook 10 for inclusion in the final paper tables. This directly resolves the limitation noted in earlier drafts that no formal backtest-overfitting test was applied despite the large number of strategy-mode combinations evaluated."""
+Outputs are saved to `reports/tables/reality_check_spa_test.csv` (per instrument) and `reports/tables/reality_check_spa_summary.csv` (aggregate), and are forwarded to Notebook 10 for the final results tables. This directly resolves the limitation noted in earlier drafts that no formal backtest-overfitting test was applied despite the large number of strategy-mode combinations evaluated."""
 
 CODE_SOURCE = '''# -- White's Reality Check (White, 2000) and Hansen's SPA Test (Hansen, 2005) --
 # Stationary bootstrap (Politis & Romano, 1994) applied to per-instrument daily

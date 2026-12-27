@@ -1113,7 +1113,7 @@ print("Function created. Use after merging regime labels.")
 print("Prepare error analysis after final model selection.")
 """
             ),
-            md("## 6. Final Tables for Research Paper"),
+            md("## 6. Final Tables"),
             code(
                 """
 # Recommended tables to export:
